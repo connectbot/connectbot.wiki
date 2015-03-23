@@ -1,1 +1,3 @@
 Everything but the sourcr code is hosted at "Google Code Hosting.":http://connectbot.org/
+
+What about adding https://github.com/connectbot/connectbot/pull/23 ?
